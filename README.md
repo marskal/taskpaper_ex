@@ -58,6 +58,12 @@ Two things are extensions to the format:
   joiner (U+2060) before an `@` is dropped after it has kept the `@` from
   being a tag.
 
+## Development
+
+With [devenv](https://devenv.sh), `devenv test` runs the same checks as CI, and
+`devenv shell` gives you Elixir and Erlang for `mix test`. Without it, any
+Elixir 1.20 will do.
+
 This project is not affiliated with TaskPaper or its maker.
 
 ## License

@@ -5,3 +5,7 @@
 *.ez
 *.tar
 erl_crash.dump
+/.devenv/
+/.devenv.flake.nix
+devenv.local.nix
+devenv.local.yaml
