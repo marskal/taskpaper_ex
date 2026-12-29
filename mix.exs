@@ -8,7 +8,7 @@ defmodule TaskPaper.MixProject do
     [
       app: :taskpaper,
       version: @version,
-      elixir: "~> 1.17",
+      elixir: "~> 1.20",
       deps: deps(),
       description: "Reads TaskPaper plain-text outlines: projects, tasks, notes, and tags.",
       package: package(),
